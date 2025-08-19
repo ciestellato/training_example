@@ -23,12 +23,17 @@ public class HelloServlet extends HttpServlet {
 	protected void doGet(HttpServletRequest request,
 			HttpServletResponse response)
 			throws ServletException, IOException {
+		// 計算
+		int x = 10;
+		int y = 3;
+		int answer = x * y;
+		
 		// 返信内容のデータ種類と文字コードを設定
 		response.setContentType("text/html; charset=UTF-8");
 		// 返信内容オブジェクトを取得
 		// ブラウザの画面に書き込みをするオブジェクト
 		PrintWriter out = response.getWriter();
-		out.println("<h2>Hello</h2><h2>サーブレットだよ</h2>");
+		out.println("<h2>Hello</h2><h2>サーブレットだよ</h2>" + answer);
 	}
 
 }
