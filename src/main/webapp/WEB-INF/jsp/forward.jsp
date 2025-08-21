@@ -1,9 +1,8 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
+<%@ page import="model.Human" %>
 <%
-String name = (String)request.getAttribute("name");
-String mail = (String)request.getAttribute("mail");
-int age = (int)request.getAttribute("age");
+Human human = (Human)request.getAttribute("human");
 %>
 <!DOCTYPE html>
 <html>
@@ -17,8 +16,7 @@ int age = (int)request.getAttribute("age");
 フォワードされたページです
 </p>
 <p>
-<%=name %>: <%=mail %><br>
-<%=age %>
+<%=human.getName() %>: <%=human.getAge() %>
 </p>
 
 </body>

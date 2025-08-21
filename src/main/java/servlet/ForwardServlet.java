@@ -9,6 +9,8 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
+import model.Human;
+
 /**
  * Servlet implementation class ForwardServlet
  */
@@ -22,11 +24,11 @@ public class ForwardServlet extends HttpServlet {
 	protected void doGet(HttpServletRequest request,
 			HttpServletResponse response)
 			throws ServletException, IOException {
+		// リクエストスコープに保存するインスタンスの生成
+		Human human = new Human("湊雄輔", 23);
 		
 		// リクエストスコープにインスタンスを保存 setAttribute("属性名", インスタンス)
-		request.setAttribute("name", "湊雄輔");
-		request.setAttribute("mail", "foo@example.com");
-		request.setAttribute("age", 25);
+		request.setAttribute("human", human);
 		
 		// フォワード
 		RequestDispatcher dispatcher =
