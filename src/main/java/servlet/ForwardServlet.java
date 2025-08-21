@@ -22,6 +22,12 @@ public class ForwardServlet extends HttpServlet {
 	protected void doGet(HttpServletRequest request,
 			HttpServletResponse response)
 			throws ServletException, IOException {
+		
+		// リクエストスコープにインスタンスを保存 setAttribute("属性名", インスタンス)
+		request.setAttribute("name", "湊雄輔");
+		request.setAttribute("mail", "foo@example.com");
+		request.setAttribute("age", 25);
+		
 		// フォワード
 		RequestDispatcher dispatcher =
 			request.getRequestDispatcher("WEB-INF/jsp/forward.jsp");
