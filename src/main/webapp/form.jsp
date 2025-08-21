@@ -7,7 +7,7 @@
 <title>アンケートフォーム</title>
 </head>
 <body>
-<form action="FormServlet" method="post">
+<form action="formCatch.jsp" method="post">
 名前：<input type="text" name="name"><br>
 メールアドレス：<input type="email" name="email"><br>
 性別：
